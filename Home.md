@@ -5,3 +5,5 @@ Welcome to the strace wiki!
 {{Button|text=button text}}
 
 * <code><nowiki>{{Clickable button|target={{fullurl:{{FULLPAGENAME}}|withJS=MediaWiki:VisualFileChange.js}}|text=This page with '''VisualFileChange'''|external=true}}</nowiki></code> → 
+
+[[Link Text|WikiLink]]
