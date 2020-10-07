@@ -14,4 +14,12 @@ Welcome to the strace wiki!
 
 [I'm a reference-style link][Arbitrary case-insensitive reference text]
 
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
+
 [I'm a relative reference to a repository file](../blob/master/LICENSE)
